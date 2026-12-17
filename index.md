@@ -372,7 +372,7 @@ description: Personal homepage of Shaoduo Fu, Tianjin University
 
   <header class="hero" id="top">
     <div>
-      <h1>Shaoduo Fu</h1>
+      <h1>Shaoduo Fu (付少铎)</h1>
       <p class="degree">Doctor of Engineering, Tianjin University</p>
 
       <div class="contact-list" aria-label="Contact information">
