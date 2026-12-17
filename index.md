@@ -1,5 +1,5 @@
 ---
-title: Shaoduo Fu
+title: Shaoduo Fu (付少铎)
 description: Personal homepage of Shaoduo Fu, Tianjin University
 ---
 
